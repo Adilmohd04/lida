@@ -7,6 +7,10 @@
 
 This repository is the public home for Lida: announcements, the roadmap, and bug reports and feature requests. The app's source code is not published here.
 
+## The problem it solves
+
+Getting help with software usually means leaving the app for a search tab, a video, or a chat window, then trying to match what it says to what is on your screen. Lida closes that gap: it sees your screen and shows you the exact next control, so you stay inside the app and keep going.
+
 ## What it does
 
 Lida works inside the app you are already using, for example when you are learning new software, stuck on a task, or want to hand off clicking and typing.
